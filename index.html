@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy - It Knows Your Corners</title>
+<!-- Static, self-contained: no scripts, no external requests, no cookies. -->
+<style>
+  :root { --bg: #f7f8f7; --ink: #17201b; --dim: #55635a; --rule: #d6ddd8; --accent: #1f7a4a; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b0f0d; --ink: #d6f5e0; --dim: #8aa596; --rule: #26332c; --accent: #6bff9e; } }
+  html { background: var(--bg); }
+  body { margin: 0 auto; max-width: 760px; padding: 32px 16px 64px; color: var(--ink); background: var(--bg);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 2em 0 0.4em; color: var(--accent); }
+  .meta { color: var(--dim); font-size: 0.9rem; margin: 0 0 1.5em; }
+  .short { border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.93rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--rule); }
+  th { color: var(--dim); font-weight: 600; }
+  code { font-size: 0.88em; overflow-wrap: anywhere; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<h1>Privacy policy - It Knows Your Corners</h1>
+
+<p class="meta">Last updated: 28 November 2026. Publisher: Dragonry Labs. Contact: Dragonrylabs@outlook.com.</p>
+
+<h2>The short version</h2>
+
+<p class="short">It Knows Your Corners is a single-player game. It learns how you play so that its enemies can adapt to you, and everything it learns stays on your device. <strong>The game is free, and it also sends anonymous gameplay data</strong> (how each wave went, and how you moved during it) when you quit, so that we can make the game better and for research. It contains nothing that identifies you or your device. It is on by default, and one switch turns it off: <strong>Settings &gt; Privacy &gt; Share gameplay data</strong>. There is no account, no advertising and no third-party analytics.</p>
+
+<h2>What the game records, on your device</h2>
+
+<div class="table"><table>
+<tr><th>What</th><th>Why</th><th>Where</th></tr>
+<tr><td><strong>Your play-style profile</strong>: statistics such as which parts of the map you spend time in, which side you peek from, your accuracy at different ranges, how often you reload in view of enemies, a skill estimate</td><td>So the enemies can adapt to you, and so the end-of-run card can show you what was learned</td><td>A small file in the game's data folder. <strong>Never sent</strong></td></tr>
+<tr><td><strong>Settings</strong> (graphics, audio, controls, accessibility options)</td><td>To remember your choices</td><td>The game's data folder. <strong>Never sent</strong> (except the four listed below)</td></tr>
+<tr><td><strong>Session logs</strong>: the game version, Windows version, the names of your processor and graphics card, wave results, any errors</td><td>So you can see what happened, or attach the log to a bug report yourself</td><td><code>logs</code> in the game's data folder; the last 10 sessions are kept. <strong>Never sent</strong></td></tr>
+<tr><td><strong>Per-wave play records</strong> of your sessions: a table of wave results, and positions and actions every tenth of a second during waves</td><td>For you to inspect, and the source of the gameplay data below</td><td>Next to the session log; the last 10 sessions are kept</td></tr>
+<tr><td><strong>Report-card images</strong>, only when you press "Save as image"</td><td>For you to keep or share yourself</td><td><code>reports</code> in the game's data folder. <strong>Never sent</strong></td></tr>
+</table></div>
+
+<p><strong>The game's data folder.</strong> For the Microsoft Store version: <code>%LOCALAPPDATA%\Packages\&lt;the game's package name&gt;\LocalState</code> (plus the game engine's own log in the same package's storage). For other versions: <code>%APPDATA%\Godot\app_userdata\Adaptive FPS</code>.</p>
+
+<h2>What the game sends</h2>
+
+<p>Only while <em>Share gameplay data</em> is on, and only when you quit the game (or, if sending did not work then, the next time you start it). Nothing is sent while you play.</p>
+
+<div class="table"><table>
+<tr><th>Sent</th><th>What exactly</th></tr>
+<tr><td><strong>A session ID</strong></td><td>A random number made fresh for every session. It is not linked to you, your device or your other sessions, and it is not stored anywhere in the game after it is sent</td></tr>
+<tr><td><strong>The game version</strong>, and whether it is a demo build</td><td>For example <code>1.0.0</code>, not a demo</td></tr>
+<tr><td><strong>Four play settings</strong></td><td>The difficulty, whether the adaptive AI is on, whether <em>Mercy</em> is on, whether <em>Calm screens</em> is on</td></tr>
+<tr><td><strong>The Mercy offer</strong></td><td>How many times the game offered to ease off after a third death on one wave, and how many times you took it or turned it down</td></tr>
+<tr><td><strong>Two coarse numbers about the display</strong></td><td>The window height in one of five steps (below 720p, 720p, 1080p, 1440p, 2160p or more), and the frame rate in one of five steps (below 30, 30-59, 60-119, 120-239, 240 or more)</td></tr>
+<tr><td><strong>How long the session lasted, and how many waves were played</strong></td><td></td></tr>
+<tr><td><strong>For each wave</strong>: the result, score, what the enemies' director planned and what it believed about your play</td><td>The per-wave table above, without its frame-time columns</td></tr>
+<tr><td><strong>During each wave, up to ten times a second</strong>: your position, movement, view direction, health, weapon, ammunition and reloading, what you hit, and the enemies' positions and actions</td><td>Numbers only</td></tr>
+</table></div>
+
+<p><strong>Not sent, ever:</strong> your name, any account, email address, IP address (we do not store it, see below), device or advertising ID, computer or user name, processor or graphics card, file paths, your profile file, session logs, screenshots, typed text, location, microphone, camera, or anything outside the game. A session's upload is at most 1.5 MB.</p>
+
+<p><strong>Why:</strong> to see where players struggle, quit or get bored, whether the enemies' adaptation is fair, and how the game runs, so that we can improve it; and for research. We do not use it for advertising, we do not sell it, and we do not try to identify anyone from it.</p>
+
+<p><strong>Research.</strong> Anonymous gameplay data may be shared with researchers or released as an open research dataset (for example, to study game AI and player behaviour). It never includes your name, account, device details or IP address. A released dataset contains the fields listed above and nothing more: the per-session random ID, the game version and settings, the two coarse display buckets, the per-wave results and the in-wave movement numbers.</p>
+
+<p><strong>Where it goes:</strong> to a database and file store we run on Supabase (Supabase, Inc., hosted on Amazon Web Services), reached over an encrypted connection. Our server code stores the upload and a row with the session ID, version, duration and wave count. It does not store your IP address or any other detail of the connection. Supabase's own infrastructure keeps short-lived request logs that include IP addresses, under its privacy policy (<a href="https://supabase.com/privacy">https://supabase.com/privacy</a>); we do not use them. Only the developer can read the data on our servers (and researchers it is shared with, as below). The game itself can only add uploads, never read them.</p>
+
+<p><strong>How long:</strong> 24 months from the day it arrives, then deleted automatically from our servers. Two exceptions, stated plainly: results we publish (numbers across many sessions), and any part of the data that has been released as an open research dataset or given to researchers before then, which can stay available after the 24 months because it is no longer only in our hands.</p>
+
+<h2>Microsoft</h2>
+
+<p>When you get the game from the Microsoft Store, Microsoft handles the download, licence and updates, and may collect data about that under its own privacy statement (<a href="https://privacy.microsoft.com/privacystatement">https://privacy.microsoft.com/privacystatement</a>). We receive only what Microsoft's Partner Center shows any publisher: aggregated, anonymous numbers such as downloads and crash counts.</p>
+
+<h2>Your choices</h2>
+
+<ul>
+<li><strong>Turn the gameplay data off</strong>: <em>Settings &gt; Privacy &gt; Share gameplay data</em> (from the title menu or the pause menu). Sending stops at once, and anything not yet sent is deleted from your device. You can turn it back on at any time; only sessions from then on are sent.</li>
+<li><strong>Data already sent</strong>: because it is anonymous and each session has its own random ID with no link to you, we usually <strong>cannot tell which sessions are yours, so deleting your data after it has been uploaded may not be possible</strong>. If you write to us with the date and time you played, we will look and delete what we can match, but we cannot promise to find it, and we cannot recall sessions already released in an open dataset. If you do not want your play to be shared, the reliable way is to turn sharing off before you play: nothing is sent from then on, and anything still waiting on your device is deleted.</li>
+<li><strong>See what is recorded</strong>: open the game's data folder; every file is plain text, CSV or PNG. Waiting uploads are in <code>telemetry\queue</code> (gzip-compressed JSON).</li>
+<li><strong>Delete it</strong>: in the game's pause menu, <em>Reset learning</em> forgets everything learned about you and deletes the profile file. Uninstalling the Microsoft Store version deletes the whole data folder. You can also delete the folder yourself at any time.</li>
+<li><strong>Turn learning off</strong>: in the pause menu, switch <em>Adaptive AI</em> off. The game then plays at a fixed difficulty and learns nothing about your play style (session logs are still written locally).</li>
+</ul>
+
+<h2>Contact</h2>
+
+<p>Questions about this policy or the data, and deletion requests: <strong>Dragonrylabs@outlook.com</strong>.</p>
+
+<h2>Children</h2>
+
+<p>The game is not directed at children under 13. The gameplay data contains no personal information about anyone, at any age.</p>
+
+<h2>Changes</h2>
+
+<p>If this policy changes, the new version will be posted at this address with a new date. A change that would send more than is listed here will be stated here before the version that does it.</p>
+</body>
+</html>
